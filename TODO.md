@@ -1,0 +1,1 @@
+- [ ] Add replace `didon` with `CopyQ`
